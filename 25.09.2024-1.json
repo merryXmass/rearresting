@@ -1,0 +1,25 @@
+{
+    "name": "Lance Rodriguez",
+    "age": 37,
+    "address": {
+        "street": "Todd Drive",
+        "city": "Lake Jordan",
+        "state": "Alaska",
+        "zip": "91254"
+    },
+    "contact": {
+        "phone": "752-751-8587",
+        "servicePhone": "800781250"
+    },
+    "birthday": "1988-19-08",
+    "ip": "197.106.35.81",
+    "foo": "bar",
+    "profile": {
+        "about": "Identify into morning near. Television black good each about property choose natural. Almost education laugh deal agent already.",
+        "bio": "Experience result or heavy outside. Generation raise reflect hit. Finish her western manage thus.\nGovernment hotel produce most. Possible lot experience simply. Republican class increase experience."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
