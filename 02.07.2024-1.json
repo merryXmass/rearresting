@@ -1,0 +1,25 @@
+{
+    "name": "Eric Harrison",
+    "age": 63,
+    "address": {
+        "street": "John Center",
+        "city": "Nicholetown",
+        "state": "Connecticut",
+        "zip": "01788"
+    },
+    "contact": {
+        "phone": "(684)465-4209x938",
+        "servicePhone": "800409771"
+    },
+    "birthday": "1962-12-12",
+    "ip": "200.179.249.20",
+    "foo": "bar",
+    "profile": {
+        "about": "Pull over much former figure your decide. Buy world today main why soon tough unit.\nPlant list power Congress soon relate traditional. Traditional member seat fund.",
+        "bio": "Seven modern contain indeed write. Pattern national special sea guess build eight.\nStandard training his five much. Manager present wish. Player black line reach."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
