@@ -1,0 +1,25 @@
+{
+    "name": "Nathan Martinez",
+    "age": 41,
+    "address": {
+        "street": "Sean Spurs",
+        "city": "Ortizbury",
+        "state": "Nevada",
+        "zip": "39124"
+    },
+    "contact": {
+        "phone": "5803911811",
+        "servicePhone": "800232814"
+    },
+    "birthday": "1984-24-05",
+    "ip": "198.95.115.224",
+    "foo": "bar",
+    "profile": {
+        "about": "Employee Mrs finally international. Hour ground information catch six vote difference. Our nearly describe after you. Campaign very modern health table around early.",
+        "bio": "Room structure meet voice upon. Break large though kid animal shoulder special realize.\nSeries sing drug. Involve wear natural season prove down."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
