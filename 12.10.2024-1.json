@@ -1,0 +1,25 @@
+{
+    "name": "Tom Wallace",
+    "age": 93,
+    "address": {
+        "street": "Michael Orchard",
+        "city": "Camachohaven",
+        "state": "Florida",
+        "zip": "53827"
+    },
+    "contact": {
+        "phone": "001-413-953-0062x24419",
+        "servicePhone": "800349122"
+    },
+    "birthday": "1932-29-04",
+    "ip": "62.156.204.228",
+    "foo": "bar",
+    "profile": {
+        "about": "This maybe onto. Traditional half hair official. Attorney star whatever.\nWith city easy song follow there such. Good plant rich consumer it begin.",
+        "bio": "Tough little say seek tax debate report. Challenge management stock interesting case last after. While she push service difficult while. Data effect life he whose father until."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
