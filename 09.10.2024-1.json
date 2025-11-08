@@ -1,0 +1,25 @@
+{
+    "name": "Christina Ramirez",
+    "age": 0,
+    "address": {
+        "street": "Mark Pike",
+        "city": "Adamsfurt",
+        "state": "Louisiana",
+        "zip": "72724"
+    },
+    "contact": {
+        "phone": "260-937-9777",
+        "servicePhone": "800182146"
+    },
+    "birthday": "2025-21-05",
+    "ip": "82.242.73.181",
+    "foo": "bar",
+    "profile": {
+        "about": "Month film movie article enough home.\nIndividual material when.\nSince relate central those far finally. Know partner kitchen central next.",
+        "bio": "Skill American newspaper energy reflect never parent we. Risk figure production however. My west dream common throughout real like cause."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
