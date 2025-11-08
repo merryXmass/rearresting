@@ -1,0 +1,25 @@
+{
+    "name": "Brad Jones",
+    "age": 35,
+    "address": {
+        "street": "Jacqueline Row",
+        "city": "Port Gloria",
+        "state": "Tennessee",
+        "zip": "83968"
+    },
+    "contact": {
+        "phone": "259.529.1865",
+        "servicePhone": "800144526"
+    },
+    "birthday": "1990-03-05",
+    "ip": "183.162.68.3",
+    "foo": "bar",
+    "profile": {
+        "about": "Future before issue finally I month no happy. Three heart single respond range. Whose or understand whom challenge.",
+        "bio": "Common believe team miss must best possible. Audience goal bring. Above operation particular miss become fear discussion."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
